@@ -1,0 +1,431 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\C#\\C# Challenge\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\finalizarcompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:finalizarcompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\cadastro2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:cadastro2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|c:\\c#\\c# challenge\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\in\u00EDcio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:in\u00EDcio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\redefinirsenha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:redefinirsenha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\in\u00EDcio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:in\u00EDcio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\finalizarcompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:finalizarcompra.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\endere\u00E7omenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:endere\u00E7omenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\pagamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:pagamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\pagamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:pagamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\menupagamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:menupagamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\cadastro2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:cadastro2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\cadastroendere\u00E7o.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:cadastroendere\u00E7o.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\cadastroendere\u00E7o.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:cadastroendere\u00E7o.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\redefinirsenha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:redefinirsenha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\m\u00E9todossalvos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:m\u00E9todossalvos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\endere\u00E7ossalvos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:endere\u00E7ossalvos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\endere\u00E7omenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:endere\u00E7omenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\m\u00E9todossalvos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:m\u00E9todossalvos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\menupagamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:menupagamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\confirmaremail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:confirmaremail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\confirmaremail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:confirmaremail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|C:\\C#\\C# Challenge\\endere\u00E7ossalvos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5E6A3CAB-09CD-4BCE-8CEF-661F5CB4A8B4}|C# Challenge.csproj|solutionrelative:endere\u00E7ossalvos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T17:43:27.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cadastro2.cs",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\Cadastro2.cs",
+              "RelativeDocumentMoniker": "Cadastro2.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\Cadastro2.cs",
+              "RelativeToolTip": "Cadastro2.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T17:43:13.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Pagamento.cs",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\Pagamento.cs",
+              "RelativeDocumentMoniker": "Pagamento.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\Pagamento.cs",
+              "RelativeToolTip": "Pagamento.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAQwOgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T17:43:59.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Endere\u00E7osSalvos.cs",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\Endere\u00E7osSalvos.cs",
+              "RelativeDocumentMoniker": "Endere\u00E7osSalvos.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\Endere\u00E7osSalvos.cs",
+              "RelativeToolTip": "Endere\u00E7osSalvos.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAYwFMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-02T23:49:36.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ConfirmarEmail.cs",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\ConfirmarEmail.cs",
+              "RelativeDocumentMoniker": "ConfirmarEmail.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\ConfirmarEmail.cs",
+              "RelativeToolTip": "ConfirmarEmail.cs",
+              "ViewState": "AQIAADgAAAAAAAAAAAAswEgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-01T00:12:51.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "M\u00E9todosSalvos.cs",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\M\u00E9todosSalvos.cs",
+              "RelativeDocumentMoniker": "M\u00E9todosSalvos.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\M\u00E9todosSalvos.cs",
+              "RelativeToolTip": "M\u00E9todosSalvos.cs",
+              "ViewState": "AQIAAEkAAAAAAAAAAAAwwFoAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-02T01:43:38.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Endere\u00E7oMenu.cs",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\Endere\u00E7oMenu.cs",
+              "RelativeDocumentMoniker": "Endere\u00E7oMenu.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\Endere\u00E7oMenu.cs",
+              "RelativeToolTip": "Endere\u00E7oMenu.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAcwLMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-02T23:29:35.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FinalizarCompra.cs [Design]",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\FinalizarCompra.cs",
+              "RelativeDocumentMoniker": "FinalizarCompra.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\FinalizarCompra.cs [Design]",
+              "RelativeToolTip": "FinalizarCompra.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-02T01:48:07.387Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T22:40:48.573Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\Form2.cs",
+              "RelativeDocumentMoniker": "Form2.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\Form2.cs [Design]",
+              "RelativeToolTip": "Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T22:41:09.284Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MenuPagamento.cs",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\MenuPagamento.cs",
+              "RelativeDocumentMoniker": "MenuPagamento.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\MenuPagamento.cs",
+              "RelativeToolTip": "MenuPagamento.cs",
+              "ViewState": "AQIAAI0AAAAAAAAAAAAowJ0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-30T22:18:44.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\Form2.cs",
+              "RelativeDocumentMoniker": "Form2.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\Form2.cs",
+              "RelativeToolTip": "Form2.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAkwBUGAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T17:42:51.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RedefinirSenha.cs",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\RedefinirSenha.cs",
+              "RelativeDocumentMoniker": "RedefinirSenha.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\RedefinirSenha.cs",
+              "RelativeToolTip": "RedefinirSenha.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAI8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T22:42:25.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "In\u00EDcio.cs",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\In\u00EDcio.cs",
+              "RelativeDocumentMoniker": "In\u00EDcio.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\In\u00EDcio.cs",
+              "RelativeToolTip": "In\u00EDcio.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-02T22:46:21.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CadastroEndere\u00E7o.cs",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\CadastroEndere\u00E7o.cs",
+              "RelativeDocumentMoniker": "CadastroEndere\u00E7o.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\CadastroEndere\u00E7o.cs*",
+              "RelativeToolTip": "CadastroEndere\u00E7o.cs*",
+              "ViewState": "AQIAAOsAAAAAAAAAAAAMwAMBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-31T23:39:07.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FinalizarCompra.cs",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\FinalizarCompra.cs",
+              "RelativeDocumentMoniker": "FinalizarCompra.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\FinalizarCompra.cs",
+              "RelativeToolTip": "FinalizarCompra.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-02T01:51:46.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "In\u00EDcio.cs [Design]",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\In\u00EDcio.cs",
+              "RelativeDocumentMoniker": "In\u00EDcio.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\In\u00EDcio.cs [Design]",
+              "RelativeToolTip": "In\u00EDcio.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-02T22:43:37.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MenuPagamento.cs [Design]",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\MenuPagamento.cs",
+              "RelativeDocumentMoniker": "MenuPagamento.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\MenuPagamento.cs [Design]",
+              "RelativeToolTip": "MenuPagamento.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-30T22:14:57.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Pagamento.cs [Design]",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\Pagamento.cs",
+              "RelativeDocumentMoniker": "Pagamento.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\Pagamento.cs [Design]",
+              "RelativeToolTip": "Pagamento.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T22:41:25.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "M\u00E9todosSalvos.cs [Design]",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\M\u00E9todosSalvos.cs",
+              "RelativeDocumentMoniker": "M\u00E9todosSalvos.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\M\u00E9todosSalvos.cs [Design]",
+              "RelativeToolTip": "M\u00E9todosSalvos.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-02T01:40:08.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Endere\u00E7oMenu.cs [Design]",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\Endere\u00E7oMenu.cs",
+              "RelativeDocumentMoniker": "Endere\u00E7oMenu.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\Endere\u00E7oMenu.cs [Design]",
+              "RelativeToolTip": "Endere\u00E7oMenu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-02T23:20:47.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CadastroEndere\u00E7o.cs [Design]",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\CadastroEndere\u00E7o.cs",
+              "RelativeDocumentMoniker": "CadastroEndere\u00E7o.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\CadastroEndere\u00E7o.cs [Design]*",
+              "RelativeToolTip": "CadastroEndere\u00E7o.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-31T23:19:14.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Endere\u00E7osSalvos.cs [Design]",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\Endere\u00E7osSalvos.cs",
+              "RelativeDocumentMoniker": "Endere\u00E7osSalvos.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\Endere\u00E7osSalvos.cs [Design]",
+              "RelativeToolTip": "Endere\u00E7osSalvos.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-02T23:48:59.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ConfirmarEmail.cs [Design]",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\ConfirmarEmail.cs",
+              "RelativeDocumentMoniker": "ConfirmarEmail.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\ConfirmarEmail.cs [Design]",
+              "RelativeToolTip": "ConfirmarEmail.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-01T00:05:44.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RedefinirSenha.cs [Design]",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\RedefinirSenha.cs",
+              "RelativeDocumentMoniker": "RedefinirSenha.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\RedefinirSenha.cs [Design]",
+              "RelativeToolTip": "RedefinirSenha.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T22:41:30.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Cadastro2.cs [Design]",
+              "DocumentMoniker": "C:\\C#\\C# Challenge\\Cadastro2.cs",
+              "RelativeDocumentMoniker": "Cadastro2.cs",
+              "ToolTip": "C:\\C#\\C# Challenge\\Cadastro2.cs [Design]",
+              "RelativeToolTip": "Cadastro2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-31T00:18:35.807Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

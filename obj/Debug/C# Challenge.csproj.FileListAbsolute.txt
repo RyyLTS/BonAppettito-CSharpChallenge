@@ -1,0 +1,22 @@
+C:\C#\C# Challenge\bin\Debug\C# Challenge.exe.config
+C:\C#\C# Challenge\bin\Debug\C# Challenge.exe
+C:\C#\C# Challenge\bin\Debug\C# Challenge.pdb
+C:\C#\C# Challenge\obj\Debug\C# Challenge.csproj.AssemblyReference.cache
+C:\C#\C# Challenge\obj\Debug\C__Challenge.Properties.Resources.resources
+C:\C#\C# Challenge\obj\Debug\C# Challenge.csproj.GenerateResource.cache
+C:\C#\C# Challenge\obj\Debug\C# Challenge.csproj.CoreCompileInputs.cache
+C:\C#\C# Challenge\obj\Debug\C# Challenge.exe
+C:\C#\C# Challenge\obj\Debug\C# Challenge.pdb
+C:\C#\C# Challenge\obj\Debug\C__Challenge.Form2.resources
+C:\C#\C# Challenge\obj\Debug\C__Challenge.RedefinirSenha.resources
+C:\C#\C# Challenge\obj\Debug\C__Challenge.Pagamento.resources
+C:\C#\C# Challenge\obj\Debug\C__Challenge.Cadastro2.resources
+C:\C#\C# Challenge\obj\Debug\C__Challenge.Login.resources
+C:\C#\C# Challenge\obj\Debug\C__Challenge.MenuPagamento.resources
+C:\C#\C# Challenge\obj\Debug\C__Challenge.CadastroEndereço.resources
+C:\C#\C# Challenge\obj\Debug\C__Challenge.ConfirmarEmail.resources
+C:\C#\C# Challenge\obj\Debug\C__Challenge.FinalizarCompra.resources
+C:\C#\C# Challenge\obj\Debug\C__Challenge.MétodosSalvos.resources
+C:\C#\C# Challenge\obj\Debug\C__Challenge.Início.resources
+C:\C#\C# Challenge\obj\Debug\C__Challenge.EndereçoMenu.resources
+C:\C#\C# Challenge\obj\Debug\C__Challenge.EndereçosSalvos.resources
